@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search Tree
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0074-search-a-2d-matrix) |
 | [0098-validate-binary-search-tree](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0098-validate-binary-search-tree) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/COZYkrish/leetcode-DSA-journey/tree/master/0039-combination-sum) |
